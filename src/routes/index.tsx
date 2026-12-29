@@ -74,11 +74,13 @@ function Index() {
       <header className="absolute inset-x-0 top-0 z-20">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
           <a href="#top" className="flex items-center gap-3" onClick={closeMenu}>
-            <img
-              src={logo.url}
-              alt="러버아이랩스 로고"
-              className="h-14 w-14 rounded-2xl bg-white p-1.5 object-contain shadow-lg shadow-black/10"
-            />
+            <span className="block h-16 w-16 shrink-0 overflow-hidden rounded-2xl bg-white shadow-lg shadow-black/10 md:h-20 md:w-20">
+              <img
+                src={logo.url}
+                alt="러버아이랩스 로고"
+                className="h-full w-full scale-150 object-contain"
+              />
+            </span>
             <span className="text-sm font-semibold tracking-[0.16em] text-white">
               rubber ai labs
             </span>
