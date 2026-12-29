@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Single-page static company site (migrated from Bolt): all content lives in `src/routes/index.tsx`, no backend. Why: the site only needs a mailto contact path.
+- Brand colors are the `cream/sand/ink/forest/mint/sage` tokens in `src/styles.css`; use those utilities, not hex values. Why: one place to change the palette.

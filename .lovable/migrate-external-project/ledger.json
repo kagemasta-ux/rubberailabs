@@ -1,0 +1,93 @@
+[
+  {
+    "capability": "code",
+    "source": "Bolt export: Vite + React 18 + Tailwind v3 single-page site (src/App.tsx)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "assets",
+    "source": "public/rubberailabs_logo.png; remote Pexels hero image URL",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "schema",
+    "source": "none (no migrations, no Supabase client; @supabase/supabase-js is an unused dependency)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "records",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "auth identities",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "authorization",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "external providers",
+    "source": "none (contact is a mailto link)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "public endpoints, callbacks, webhooks",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "schedules",
+    "source": "none",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "secrets",
+    "source": "none (no environment variables)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "cutover",
+    "source": "Bolt-hosted site / any custom domain",
+    "outcome": "user action",
+    "status": "pending",
+    "next_action": "Publish in Lovable and point the domain here when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "-",
+    "outcome": "browser check of the migrated page",
+    "status": "verified",
+    "next_action": null
+  }
+]
