@@ -82,7 +82,7 @@ function Index() {
               />
             </span>
             <span className="text-sm font-semibold tracking-[0.16em] text-white">
-              rubber ai labs
+              Rubber AI Labs
             </span>
           </a>
 
@@ -216,7 +216,7 @@ function Index() {
                   </p>
                 </div>
                 <div className="flex items-end justify-between border-t border-white/10 pt-5">
-                  <span className="text-xs text-white/40">rubber ai labs</span>
+                  <span className="text-xs text-white/40">Rubber AI Labs</span>
                   <MoveUpRight className="text-mint" size={18} />
                 </div>
               </div>
@@ -362,7 +362,7 @@ function Index() {
               </div>
             </div>
             <div className="mt-20 flex flex-col justify-between gap-6 border-t border-white/15 pt-6 text-xs text-white/35 sm:flex-row">
-              <span>© {new Date().getFullYear()} rubber ai labs. All rights reserved.</span>
+              <span>© {new Date().getFullYear()} Rubber AI Labs. All rights reserved.</span>
               <span>주식회사 러버아이랩스 · 대표 배광진 · 사업자등록번호 587-81-00262</span>
             </div>
           </div>

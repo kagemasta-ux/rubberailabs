@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "러버아이랩스 | SaaS 성장 파트너" },
       { name: "description", content: "SaaS 솔루션 도입을 위한 전문 인력을 연결하는 러버아이랩스" },
-      { name: "author", content: "rubber ai labs" },
+      { name: "author", content: "Rubber AI Labs" },
       { property: "og:title", content: "러버아이랩스 | SaaS 성장 파트너" },
       { property: "og:description", content: "SaaS 솔루션 도입을 위한 전문 인력을 연결하는 러버아이랩스" },
       { property: "og:type", content: "website" },
