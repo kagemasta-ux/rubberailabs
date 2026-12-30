@@ -14,6 +14,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 
 import logoUrl from "@/assets/rubberailabs_logo.png";
+import { ContactDialog } from "@/components/ContactDialog";
 
 const TITLE = "러버아이랩스 | SaaS 성장 파트너";
 const DESCRIPTION =
@@ -66,6 +67,7 @@ const focusPoints = [
 
 function Index() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [contactOpen, setContactOpen] = useState(false);
 
   const closeMenu = () => setMenuOpen(false);
 
@@ -101,12 +103,13 @@ function Index() {
             </a>
           </nav>
 
-          <a
+          <button
+            type="button"
             className="hidden items-center gap-2 rounded-full border border-white/25 px-5 py-2.5 text-sm font-medium text-white transition-all hover:border-white hover:bg-white hover:text-forest md:flex"
-            href="#contact"
+            onClick={() => setContactOpen(true)}
           >
             함께 시작하기 <ArrowUpRight size={16} strokeWidth={1.8} />
-          </a>
+          </button>
 
           <button
             className="rounded-full border border-white/25 p-2 text-white md:hidden"
@@ -144,6 +147,16 @@ function Index() {
             >
               Contact
             </a>
+            <button
+              type="button"
+              className="mt-1 flex w-full items-center justify-between rounded-xl bg-mint px-4 py-3 text-sm font-semibold text-forest"
+              onClick={() => {
+                closeMenu();
+                setContactOpen(true);
+              }}
+            >
+              함께 시작하기 <ArrowUpRight size={16} strokeWidth={1.8} />
+            </button>
           </nav>
         )}
       </header>
@@ -368,6 +381,7 @@ function Index() {
           </div>
         </section>
       </main>
+      <ContactDialog open={contactOpen} onOpenChange={setContactOpen} />
     </div>
   );
 }

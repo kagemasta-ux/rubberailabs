@@ -31,6 +31,7 @@ use the editor.
 
 ## Project rules
 
-- Single-page static company site (migrated from Bolt): all content lives in `src/routes/index.tsx`, no backend. Why: the site only needs a mailto contact path.
+- Single-page static company site (migrated from Bolt): all content lives in `src/routes/index.tsx`. Why: the site is one page.
 - Brand colors are the `cream/sand/ink/forest/mint/sage` tokens in `src/styles.css`; use those utilities, not hex values. Why: one place to change the palette.
 - Images the site shows are committed in the repo (`src/assets`, `public`) and imported directly, not referenced through `.asset.json` CDN pointers. Why: the site is also deployed from GitHub to outside hosting, where `/__l5e/` asset URLs do not exist.
+- The contact form is the one backend feature: `submitContact` (`src/lib/contact.functions.ts`) stores each submission in `contact_submissions` on Lovable Cloud, then emails the owner. Why: a submission must survive a failed email. It only works where the server runs (Lovable hosting), not on a static export.
