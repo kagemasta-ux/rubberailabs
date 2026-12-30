@@ -13,7 +13,7 @@ import {
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 
-import logo from "@/assets/rubberailabs_logo.png.asset.json";
+import logoUrl from "@/assets/rubberailabs_logo.png";
 
 const TITLE = "러버아이랩스 | SaaS 성장 파트너";
 const DESCRIPTION =
@@ -76,7 +76,7 @@ function Index() {
           <a href="#top" className="flex items-center gap-3" onClick={closeMenu}>
             <span className="block h-16 w-16 shrink-0 overflow-hidden rounded-2xl bg-white shadow-lg shadow-black/10 md:h-20 md:w-20">
               <img
-                src={logo.url}
+                src={logoUrl}
                 alt="러버아이랩스 로고"
                 className="h-full w-full scale-150 object-contain"
               />
