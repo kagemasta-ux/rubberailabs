@@ -1,5 +1,4 @@
 import { useMutation } from "@tanstack/react-query";
-import { useServerFn } from "@tanstack/react-start";
 import { ArrowUpRight, CircleCheck } from "lucide-react";
 import { useState, type FormEvent } from "react";
 
@@ -14,8 +13,19 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { contactSchema } from "@/lib/contact-schema";
-import { submitContact } from "@/lib/contact.functions";
+import { contactEndpoint } from "@/lib/contact-endpoint";
+import { contactSchema, type ContactInput } from "@/lib/contact-schema";
+
+async function send(input: ContactInput): Promise<{ ok: boolean }> {
+  const response = await fetch(contactEndpoint(window.location.hostname), {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(input),
+  });
+  if (!response.ok) return { ok: false };
+  const result = (await response.json()) as { ok?: unknown };
+  return { ok: result.ok === true };
+}
 
 type Errors = { email?: string; message?: string; privacyConsent?: string };
 
@@ -33,7 +43,6 @@ export function ContactDialog({
   const [errors, setErrors] = useState<Errors>({});
   const [done, setDone] = useState(false);
 
-  const send = useServerFn(submitContact);
   const mutation = useMutation({
     mutationFn: send,
     onSuccess: (result) => {
@@ -71,7 +80,7 @@ export function ContactDialog({
       return;
     }
     setErrors({});
-    mutation.mutate({ data: parsed.data });
+    mutation.mutate(parsed.data);
   };
 
   return (
